@@ -4,7 +4,6 @@ Expanded Materials - Metals includes a custom one that is very useful for patche
 
 ```xml
 <li Class="PatchOperationSequence">
-	<success>Always</success>
 	<operations>
 		<li Class="PatchOperationTest">
 			<xpath>Defs/ThingDef[@ParentName = "BuildingBase" and costList/VFE_ComponentMechanoid and not(comps/ li[@Class = "VFE.Mechanoids.CompProperties_MachineChargingStation"])]/costList/Steel</xpath>
